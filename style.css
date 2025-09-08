@@ -1,0 +1,84 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f9f9f9;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 100%;
+    margin: 0 auto;
+    padding: 20px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    gap: 350px;
+}
+
+img {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 999px;
+    border-color: blueviolet;
+    border: solid 4px;
+}
+
+.username {
+    font-size: 24px;
+    font-weight: bold;
+    color: #333;
+}
+
+.info {
+    display: flex;
+    flex-direction: column;
+}
+
+.name, .stats {
+    display: flex;
+    gap: 50px;
+    align-items: center;
+}
+
+.follow, .message {
+    background-color: darkgray;
+    color: black;
+    font-weight: bold;
+    border: none;
+    padding: 4px;
+    width: 100px;
+    height: 30px;
+    border-radius: 2px;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.followers, .posts, .following {
+    font-size: 17px;
+    color: black;
+    font-weight: bolder;
+}
+
+.myname {
+    font-size: 17px;
+    color: black;
+    font-weight: bold;
+}
+.bio {
+    font-size: 15px;
+    color: black;
+}
+
+.biocontent {
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    gap: 0px;
+    padding: 0;
+}
+.class {
+    font-size: 15px;
+    color: gray;
+}
